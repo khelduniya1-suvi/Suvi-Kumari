@@ -1,0 +1,6 @@
+{
+  "name": "Suvi AI Voice Assistant",
+  "description": "Futuristic AI Voice Assistant for Ritesh (Boss) with Hindi/Hinglish/English support, 'Hey Suvi' wake word, smart device controls, app launcher, reminders, notifications, glowing interactive orb, and full Android APK production source export.",
+  "requestFramePermissions": ["microphone", "camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
